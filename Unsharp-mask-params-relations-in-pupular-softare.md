@@ -1,6 +1,3 @@
-Unsharp mask params relations in pupular softare
-------------------------------------------------
-
 There is correspondence between Unsharp Mask parameters names and scales in widely used graphics software. 
 
 Parameter | Adobe Photoshop | ImageMagick | GIMP 
