@@ -1,4 +1,4 @@
-Editing Unsharp mask params relations in pupular softare
+Editing Unsharp mask params relations in popular softare
 --------------------------------------------------------
 
 There is correspondence between Unsharp Mask parameters names and scales in widely used graphics software. 
