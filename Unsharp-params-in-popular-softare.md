@@ -4,7 +4,7 @@ Parameter | Adobe Photoshop | ImageMagick | GIMP
 ----------|-----------------|-------------|------
 Radius    |       1x        |     1x      | 2.5x 
 Amount    |      100x       |     1x      |  1x  
-Threshold |        1x       |     1x      |  1x  
+Threshold |        1x       |     1/255x  |  1x  
 
 These numbers are theoretical, in fact for example Photoshop and ImageMagick don't give pixel-wise same results because
 each program uses own approxmations that has own errors.
