@@ -12,3 +12,5 @@ each program uses own approxmations that has own errors.
 Note that in ImageMagick radius is called `sigma`, and the value called `radius` in ImageMagick actually is not the Blur
 radius, but the radius of a convolution matrix (and without special neccesarity one could feel free to set it equal to 0
 which means auto-selection of these value).
+
+In Pica and GIMP, USM is applied to the [relative brightness](http://www.huevaluechroma.com/093.php) to minimize color shift.  In Photoshop and ImageMagick, USM is applied to all channels independently.
