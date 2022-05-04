@@ -16,4 +16,4 @@ These two blog posts also explain canvas memory limitations on iOS in more detai
 
 https://pqina.nl/blog/canvas-area-exceeds-the-maximum-limit/
 
-https://pqina.nl/blog/canvas-area-exceeds-the-maximum-limit/
+https://pqina.nl/blog/total-canvas-memory-use-exceeds-the-maximum-limit/
