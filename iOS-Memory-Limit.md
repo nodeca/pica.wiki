@@ -11,3 +11,7 @@ Pica is used by many apps specifically for image resize on iOS devices.
 
 More details:
 https://bugs.webkit.org/show_bug.cgi?id=187279
+
+These two blog posts also explain canvas memory limitations on iOS in more detail:
+https://pqina.nl/blog/canvas-area-exceeds-the-maximum-limit/
+https://pqina.nl/blog/canvas-area-exceeds-the-maximum-limit/
